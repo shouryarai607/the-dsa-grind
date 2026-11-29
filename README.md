@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/shouryarai607/the-dsa-grind/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/shouryarai607/the-dsa-grind/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/shouryarai607/the-dsa-grind/tree/master/0018-4sum) |
+| [0035-search-insert-position](https://github.com/shouryarai607/the-dsa-grind/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/shouryarai607/the-dsa-grind/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/shouryarai607/the-dsa-grind/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/shouryarai607/the-dsa-grind/tree/master/0053-maximum-subarray) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/shouryarai607/the-dsa-grind/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shouryarai607/the-dsa-grind/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0611-valid-triangle-number](https://github.com/shouryarai607/the-dsa-grind/tree/master/0611-valid-triangle-number) |
 | [0704-binary-search](https://github.com/shouryarai607/the-dsa-grind/tree/master/0704-binary-search) |
