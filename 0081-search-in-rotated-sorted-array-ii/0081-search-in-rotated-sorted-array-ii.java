@@ -18,6 +18,7 @@ class Solution {
             }
             else if(nums[low] == nums[mid] && nums[high] == nums[mid]){
                 low++;high--;
+                continue;
             }
             else if(nums[low] <= nums[mid]){
                 if(target < nums[mid] && nums[low] <= target){
