@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0454-4sum-ii](https://github.com/shouryarai607/the-dsa-grind/tree/master/0454-4sum-ii) |
 | [0523-continuous-subarray-sum](https://github.com/shouryarai607/the-dsa-grind/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/shouryarai607/the-dsa-grind/tree/master/0525-contiguous-array) |
+| [0540-single-element-in-a-sorted-array](https://github.com/shouryarai607/the-dsa-grind/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/shouryarai607/the-dsa-grind/tree/master/0560-subarray-sum-equals-k) |
 | [0611-valid-triangle-number](https://github.com/shouryarai607/the-dsa-grind/tree/master/0611-valid-triangle-number) |
 | [0704-binary-search](https://github.com/shouryarai607/the-dsa-grind/tree/master/0704-binary-search) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shouryarai607/the-dsa-grind/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0278-first-bad-version](https://github.com/shouryarai607/the-dsa-grind/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/shouryarai607/the-dsa-grind/tree/master/0374-guess-number-higher-or-lower) |
+| [0540-single-element-in-a-sorted-array](https://github.com/shouryarai607/the-dsa-grind/tree/master/0540-single-element-in-a-sorted-array) |
 | [0611-valid-triangle-number](https://github.com/shouryarai607/the-dsa-grind/tree/master/0611-valid-triangle-number) |
 | [0704-binary-search](https://github.com/shouryarai607/the-dsa-grind/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/shouryarai607/the-dsa-grind/tree/master/0744-find-smallest-letter-greater-than-target) |
