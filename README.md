@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/shouryarai607/the-dsa-grind/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/shouryarai607/the-dsa-grind/tree/master/0304-range-sum-query-2d-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/shouryarai607/the-dsa-grind/tree/master/0347-top-k-frequent-elements) |
+| [0410-split-array-largest-sum](https://github.com/shouryarai607/the-dsa-grind/tree/master/0410-split-array-largest-sum) |
 | [0454-4sum-ii](https://github.com/shouryarai607/the-dsa-grind/tree/master/0454-4sum-ii) |
 | [0523-continuous-subarray-sum](https://github.com/shouryarai607/the-dsa-grind/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/shouryarai607/the-dsa-grind/tree/master/0525-contiguous-array) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/shouryarai607/the-dsa-grind/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shouryarai607/the-dsa-grind/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/shouryarai607/the-dsa-grind/tree/master/0152-maximum-product-subarray) |
+| [0410-split-array-largest-sum](https://github.com/shouryarai607/the-dsa-grind/tree/master/0410-split-array-largest-sum) |
 | [0918-maximum-sum-circular-subarray](https://github.com/shouryarai607/the-dsa-grind/tree/master/0918-maximum-sum-circular-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/shouryarai607/the-dsa-grind/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/shouryarai607/the-dsa-grind/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shouryarai607/the-dsa-grind/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0278-first-bad-version](https://github.com/shouryarai607/the-dsa-grind/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/shouryarai607/the-dsa-grind/tree/master/0374-guess-number-higher-or-lower) |
+| [0410-split-array-largest-sum](https://github.com/shouryarai607/the-dsa-grind/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/shouryarai607/the-dsa-grind/tree/master/0540-single-element-in-a-sorted-array) |
 | [0611-valid-triangle-number](https://github.com/shouryarai607/the-dsa-grind/tree/master/0611-valid-triangle-number) |
 | [0704-binary-search](https://github.com/shouryarai607/the-dsa-grind/tree/master/0704-binary-search) |
@@ -188,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/shouryarai607/the-dsa-grind/tree/master/0011-container-with-most-water) |
+| [0410-split-array-largest-sum](https://github.com/shouryarai607/the-dsa-grind/tree/master/0410-split-array-largest-sum) |
 | [0611-valid-triangle-number](https://github.com/shouryarai607/the-dsa-grind/tree/master/0611-valid-triangle-number) |
 | [0881-boats-to-save-people](https://github.com/shouryarai607/the-dsa-grind/tree/master/0881-boats-to-save-people) |
 ## Timsort
@@ -250,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/shouryarai607/the-dsa-grind/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/shouryarai607/the-dsa-grind/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/shouryarai607/the-dsa-grind/tree/master/0304-range-sum-query-2d-immutable) |
+| [0410-split-array-largest-sum](https://github.com/shouryarai607/the-dsa-grind/tree/master/0410-split-array-largest-sum) |
 | [0523-continuous-subarray-sum](https://github.com/shouryarai607/the-dsa-grind/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/shouryarai607/the-dsa-grind/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/shouryarai607/the-dsa-grind/tree/master/0560-subarray-sum-equals-k) |
